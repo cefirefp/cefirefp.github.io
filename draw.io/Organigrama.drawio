@@ -1,28 +1,28 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36">
   <diagram name="Page-1" id="97916047-d0de-89f5-080d-49f4d83e522f">
-    <mxGraphModel dx="3124" dy="1733" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1.5" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+    <mxGraphModel dx="1332" dy="710" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1.5" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="2" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="DIRECTOR GENERAL&#xa;DE FORMACIÓN PROFESIONAL&#xa;Armando Martí Recuenco" vertex="1">
           <mxGeometry height="60" width="310" x="650" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="4" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Subdirección General de Ordenación&#xa; y Planificación de la FP&#xa;José Muñoz Giner" vertex="1">
+        <mxCell id="4" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Subdirección General de Formación Profesional&#xa;José Muñoz Giner" vertex="1">
           <mxGeometry height="60" width="322" x="340" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="6" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Subdirección General de Innovación,&#xa;Orientación y Acreditación Profesional&#xa;Carolina Part Julio" vertex="1">
-          <mxGeometry height="60" width="360" x="920" y="385" as="geometry" />
+        <mxCell id="6" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Subdirección General de Orientación y&#xa;Cualificación Profesional y del Instituto Valenciano&#xa;de Cualificaciones Profesionales&#xa;Carolina Part Julio" vertex="1">
+          <mxGeometry height="80" width="360" x="920" y="380" as="geometry" />
         </mxCell>
-        <mxCell id="8" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio de Ordenación &#xa;de la la FP&#xa;Tania Fernández Navarro" vertex="1">
-          <mxGeometry height="60" width="220" x="228" y="570" as="geometry" />
+        <mxCell id="8" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio de Ordenación y&#xa;Planificación de la FP&#xa;María Inmaculada Oliver Monleón" vertex="1">
+          <mxGeometry height="60" width="244" x="228" y="571" as="geometry" />
         </mxCell>
-        <mxCell id="13" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio de Planificación&#xa;de la FP&#xa;" vertex="1">
+        <mxCell id="13" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio de Innovación&#xa;y Fondos Europeos de FP&#xa;Manuel Peinado Villanueva" vertex="1">
           <mxGeometry height="60" width="250" x="540" y="571" as="geometry" />
         </mxCell>
-        <mxCell id="18" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio del Innovación&#xa;e Internacionalización de la FP&#xa;" vertex="1">
+        <mxCell id="18" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio del Instituto Valenciano &#xa;de Cualificaciones Profesionales&#xa;Alberto Gregori Herranz Peris" vertex="1">
           <mxGeometry height="60" width="244" x="826" y="573" as="geometry" />
         </mxCell>
-        <mxCell id="23" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio de Orientación&#xa;y Acreditación Profesional&#xa;Alberto Gregori Herranz Peris" vertex="1">
+        <mxCell id="23" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="Servicio de Orientación Profesional&#xa;Francisco Javier Abad Alonso" vertex="1">
           <mxGeometry height="60" width="270" x="1120" y="573" as="geometry" />
         </mxCell>
         <mxCell id="24" parent="1" style="rounded=1;fillColor=#10739E;strokeColor=none;shadow=1;gradientColor=none;fontStyle=1;fontColor=#FFFFFF;fontSize=14;" value="CEFIRE FP&#xa;Director&#xa;Alfredo Rafael Vicente Boix" vertex="1">
@@ -56,9 +56,11 @@
             <mxPoint x="122" y="165.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="37" edge="1" parent="1" source="6" style="edgeStyle=elbowEdgeStyle;elbow=vertical;strokeWidth=4;endArrow=block;endFill=1;fontStyle=1;strokeColor=#23445D;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="23" value="">
+        <mxCell id="37" edge="1" parent="1" source="6" style="edgeStyle=elbowEdgeStyle;elbow=vertical;strokeWidth=4;endArrow=block;endFill=1;fontStyle=1;strokeColor=#23445D;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.481;entryY=0.044;entryDx=0;entryDy=0;entryPerimeter=0;" target="23" value="">
           <mxGeometry height="100" width="100" x="22" y="165.5" as="geometry">
-            <Array as="points" />
+            <Array as="points">
+              <mxPoint x="1180" y="510" />
+            </Array>
             <mxPoint x="772" y="405.5" as="sourcePoint" />
             <mxPoint x="122" y="165.5" as="targetPoint" />
           </mxGeometry>
