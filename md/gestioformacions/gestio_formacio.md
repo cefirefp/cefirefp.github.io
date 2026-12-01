@@ -37,16 +37,22 @@ Una vegada creada la formació en Gesform, cal completar en l’aplicació del C
 
 ---
 
-### 📝 Alta en Gesform.-  Donar d’alta les dades de la formació en l’aplicació
+### 2.1 📝 Alta en Gesform.-  Donar d’alta les dades de la formació en l’aplicació
 
 En l’aplicació del CEFIRE, dins de **Alta en Gesform**, cal donar d’alta les dades de la formació obtingudes en Gesform:
 
 * **Codi del curs**.
-* **Data d’inscripció**.
-* **Data de confirmació**.
-* **Data de les llistes definitives**.
+* **Data d'inici d'inscripció**.
+* **Data fi d'inscripció**.
+* **Data fi de confirmació**.
+
+I després omplir les dades en l'aplicació:
+![Mòduls de gestió de la formació](../images/gestioformacions/alta_gesform.png){: .center}
 
 És important respectar l’ordre de les dates: inscripció, confirmació i llistes definitives.
+
+!!! note "⭐ Tip"
+    Si polses el botó "Importar de Gesform", t'impoorte les dades de Gesfrom i no cal possar res a mà.
 
 🔄 Estats de la formació
 
@@ -60,7 +66,7 @@ Cal anar actualitzant l’estat de la formació en Gesform a mesura que avance l
 
 ---
 
-### 📑 Fitxa econòmica
+### 2.2 📑 Fitxa econòmica
 La **fitxa econòmica** és un document obligatori quan correspon segons el tipus de ponent. Assegura la coherència entre la planificació pedagògica i la gestió econòmica del curs i és necessària per a preparar la documentació posterior: contractes, justificacions i informes.
 
 La fitxa econòmica la genera l’aplicació. L’assessor/a l’ha de signar mitjançant la mateixa aplicació i, una vegada signada, s’enviarà automàticament al director del CEFIRE perquè la signe. Quan el director l’haja signada, aquest pas quedarà completat.
@@ -73,7 +79,7 @@ La fitxa econòmica la genera l’aplicació. L’assessor/a l’ha de signar mi
 
 ---  
 
-### 👥 Autoritzacions dels ponents
+### 2.3 👥 Dades dels ponentes, Autoritzacions dels ponents i guia didàctica
 
 Des de l’aplicació es generen les autoritzacions que corresponen a cada ponent. Cal descarregar-les i enviar-les als ponents perquè les emplenen i les signen digitalment. Una vegada signades, s’han de pujar de nou a l’aplicació.
 
@@ -81,6 +87,8 @@ Les autoritzacions que cal gestionar són:
 
 * **Autorització d’ús de materials oberts**.
 * **Autorització de gravació i difusió**.
+* **Dades del ponent**.
+* **Guia didàctica**. Sols cal fer-ne una per curs, la pot signar digitalment qualsevol dels ponents
 
 Quan s’hagen pujat correctament totes les autoritzacions signades, aquest apartat quedarà completat.
 
@@ -88,7 +96,7 @@ Quan s’hagen pujat correctament totes les autoritzacions signades, aquest apar
 
 ---
 
-### 🗺️💻 Competència Digital Docent (CDD)
+### 2.4 🗺️💻 Competència Digital Docent (CDD)
 
 El **mapejat de la Competència Digital Docent (CDD)** és un procés obligatori que permet vincular cada acció formativa amb les àrees i nivells del marc de competència digital docent.
 
