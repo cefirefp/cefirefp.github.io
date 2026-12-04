@@ -121,4 +121,333 @@ table td:contains("✓") {
   white-space: inherit !important;
   word-break: break-word !important;
   overflow-wrap: anywhere !important;
+}   CEFIRE FP - IDENTIDAD VISUAL CORPORATIVA
+   ========================================== */
+
+:root {
+    --cefire-green: #A0F0B8;
+    --cefire-turquoise: #70B8C0;
+    --cefire-blue: #80A8F8;
+    --cefire-dark: #315C68;
+    --cefire-bg: #F3F7F9;
+}
+
+/* Fondo general */
+.md-main {
+    background: var(--cefire-bg) !important;
+}
+
+/* Títulos de sección */
+.md-typeset h2 {
+    color: var(--cefire-dark);
+    font-weight: 700;
+}
+
+/* ==========================================
+   TARJETAS DE ÁREAS DE TRABAJO
+   ========================================== */
+
+.md-typeset .grid.cards > ul > li {
+    border: 1px solid #DCE7EA !important;
+    border-top: 5px solid var(--cefire-turquoise) !important;
+    border-radius: 14px !important;
+    padding: 1.2rem !important;
+    box-shadow: 0 3px 10px rgba(49, 92, 104, 0.08);
+    transition: all 0.25s ease;
+}
+
+/* Colores corporativos por tarjeta */
+
+.md-typeset .grid.cards > ul > li:nth-child(1) {
+    background: #EDF4FF !important;
+    border-top-color: #80A8F8 !important;
+}
+
+.md-typeset .grid.cards > ul > li:nth-child(2) {
+    background: #EAF8F5 !important;
+    border-top-color: #70B8C0 !important;
+}
+
+.md-typeset .grid.cards > ul > li:nth-child(3) {
+    background: #EAF8EF !important;
+    border-top-color: #80D6A0 !important;
+}
+
+.md-typeset .grid.cards > ul > li:nth-child(4) {
+    background: #EDF1FF !important;
+    border-top-color: #899EE8 !important;
+}
+
+.md-typeset .grid.cards > ul > li:nth-child(5) {
+    background: #E5F5F7 !important;
+    border-top-color: #70B8C0 !important;
+}
+
+.md-typeset .grid.cards > ul > li:nth-child(6) {
+    background: #EFF5FF !important;
+    border-top-color: #80A8F8 !important;
+}
+
+.md-typeset .grid.cards > ul > li:nth-child(7) {
+    background: #EAF8EF !important;
+    border-top-color: #A0DDB8 !important;
+}
+
+/* Efecto al pasar el ratón */
+
+.md-typeset .grid.cards > ul > li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(49, 92, 104, 0.15);
+}
+
+/* Títulos de tarjetas */
+
+.md-typeset .grid.cards > ul > li strong {
+    color: var(--cefire-dark);
+    font-size: 0.95rem;
+}
+
+/* Enlaces de las tarjetas */
+
+.md-typeset .grid.cards > ul > li a {
+    color: #426E91;
+    font-weight: 600;
+}
+
+/* ==========================================
+   MODO OSCURO
+   ========================================== */
+
+[data-md-color-scheme="slate"] .md-main {
+    background: #202A32 !important;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li {
+    background: #293943 !important;
+    border-color: #42545D !important;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li strong {
+    color: #B9DDE0;
+}
+.cefire-logo {
+    display: block;
+    width: 300px !important;
+    max-width: 300px !important;
+    height: auto !important;
+    margin: 0 auto;
+}
+
+/* CABECERA PRINCIPAL */
+.cefire-hero {
+    text-align: center;
+    padding: 18px 20px 10px;
+    margin-bottom: 12px;
+}
+
+.cefire-eyebrow {
+    color: #568b91;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.cefire-hero h1 {
+    color: #315C68;
+    font-size: 2rem;
+    margin: 0 0 12px;
+    border: none;
+}
+
+.cefire-logo {
+    display: block;
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    margin: 12px auto 0;
+}
+
+/* ÁREAS DE TRABAJO */
+.cefire-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.cefire-card {
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(49, 92, 104, 0.10);
+    border-top: 4px solid #80A8F8;
+    box-shadow: 0 3px 10px rgba(49, 92, 104, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cefire-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(49, 92, 104, 0.12);
+}
+
+.cefire-card-blue {
+    background: #edf2ff;
+    border-top-color: #80A8F8;
+}
+
+.cefire-card-green {
+    background: #e8f6f2;
+    border-top-color: #70B8C0;
+}
+
+.cefire-card-mint {
+    background: #eaf7ed;
+    border-top-color: #A0DDB8;
+}
+
+.cefire-card h3 {
+    color: #315C68;
+    font-size: 1rem;
+    margin-top: 0;
+}
+
+.cefire-card p {
+    line-height: 1.6;
+}
+
+.cefire-card a {
+    color: #426d88;
+    font-weight: 700;
+}
+
+/* PIE DE PÁGINA */
+.cefire-footer {
+    text-align: center;
+    color: #668087;
+    font-size: 0.85rem;
+    padding: 18px 10px;
+    margin-top: 24px;
+    border-top: 1px solid #dce8e8;
+}
+
+/* MÓVILES */
+@media (max-width: 700px) {
+    .cefire-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cefire-hero h1 {
+        font-size: 1.55rem;
+    }
+
+    .cefire-logo {
+        width: 240px;
+    }
+}
+
+/* ==========================================
+   CEFIRE FP - AJUSTES FINALES DE COLORES
+   ========================================== */
+
+/* MODO CLARO: fondo corporativo */
+[data-md-color-scheme="default"] .md-main,
+[data-md-color-scheme="default"] .md-content,
+[data-md-color-scheme="default"] .md-content__inner {
+    background-color: #F3F7F9 !important;
+}
+
+/* MODO CLARO: color del texto de las tarjetas */
+[data-md-color-scheme="default"] .cefire-card {
+    color: #315C68 !important;
+}
+
+[data-md-color-scheme="default"] .cefire-card h3,
+[data-md-color-scheme="default"] .cefire-card p,
+[data-md-color-scheme="default"] .cefire-card strong {
+    color: #315C68 !important;
+}
+
+
+/* ==========================================
+   CEFIRE FP - MODO OSCURO REFINADO
+   ========================================== */
+
+/* Fondo general */
+[data-md-color-scheme="slate"] .md-main,
+[data-md-color-scheme="slate"] .md-content,
+[data-md-color-scheme="slate"] .md-content__inner {
+    background-color: #202D36 !important;
+}
+
+/* Cabecera */
+[data-md-color-scheme="slate"] .cefire-hero {
+    background: transparent;
+}
+
+[data-md-color-scheme="slate"] .cefire-hero h1 {
+    color: #D8EBEE !important;
+    font-weight: 600;
+}
+
+[data-md-color-scheme="slate"] .cefire-eyebrow {
+    color: #A0F0B8 !important;
+}
+
+/* Tarjetas */
+[data-md-color-scheme="slate"] .cefire-card {
+    background: #30434D !important;
+    border: 1px solid #49616B !important;
+    border-top: 4px solid #70B8C0 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    color: #E5EFF1 !important;
+}
+
+/* Diferenciación de tarjetas */
+[data-md-color-scheme="slate"] .cefire-card-blue {
+    background: #304153 !important;
+    border-top-color: #80A8F8 !important;
+}
+
+[data-md-color-scheme="slate"] .cefire-card-green {
+    background: #304B49 !important;
+    border-top-color: #70B8C0 !important;
+}
+
+[data-md-color-scheme="slate"] .cefire-card-mint {
+    background: #344B42 !important;
+    border-top-color: #A0F0B8 !important;
+}
+
+/* Textos */
+[data-md-color-scheme="slate"] .cefire-card h3 {
+    color: #D8EBEE !important;
+}
+
+[data-md-color-scheme="slate"] .cefire-card p {
+    color: #D0DFE3 !important;
+}
+
+/* Enlaces */
+[data-md-color-scheme="slate"] .cefire-card a {
+    color: #A0F0B8 !important;
+    font-weight: 700;
+}
+
+/* Pie de página */
+[data-md-color-scheme="slate"] .cefire-footer {
+    color: #B9DDE0;
+    border-top-color: #49616B;
+}
+
+/* Hover */
+[data-md-color-scheme="slate"] .cefire-card:hover {
+    border-color: #70B8C0 !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Transiciones suaves */
+.cefire-card {
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                transform 0.25s ease;
 }

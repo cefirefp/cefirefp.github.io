@@ -10,7 +10,7 @@ La difusió del curs l'haurem de fer aquestes vies:
 | 📢 Forma de difusió | 📬 Qui ho gestiona / A qui s’envia /  | 📝 Observacions |
 |--------------------|----------------------------------|----------------|
 | ✉️ **Correu electrònic** | Assesor envía un mail als caps de departament de la família professional corresponent | Correu model establit. Demanar que ho difonguen al professorat del departament. |
-| 🌐 **Web del CEFIRE** | Gloria | Avisar per WhatsApp, correu electrònic o telefonada per a publicar el banner al carrusel web. |
+| 🌐 **Web del CEFIRE** | Gloria | L'aplicació enviarà setmanalment un correu electrònic amb les formacions que entren en període d'inscripció i Glòria els publicarà. |
 <!-- | 📸 **Instagram** | Directora General. Ommplim la [Excel]( {{enlaces.excel_instagram}} ){target="_blank"} | Cal preparar imatge i guardar-la en la carpeta del curs i en la carpeta dels banners, i un text descriptiu en la Excel. <br>Publicació subjecta a decisió de la DG. |
 | ✈️ **Canal de Telegram [som_fp]( {{enlaces.enllaç_telegram_som_fp}} ){target="_blank"}** | Gloria | Enviar banner del curs i breu descripció sol·licitant la publicació via Whatsapp o Telegram.<br **Opcional però molt recomanable**. | -->
 
@@ -93,9 +93,6 @@ Salutacions,
 
 ```
 
-#### 🌐 Web
-Per a sol·licitar la publicació del banner del curs en el carrusel de banners web, cal avisar a Gloria mitjançant un WhatsApps, un [Correu Electrònic](mailto:mg.munozgonzalez@edu.gva.es) o una telefonada.
-
 <!--
 #### 📸 Instagram
 La publicació a través d'Instagram es una decisió de la Directora General, però nosaltres haurem de pujar tota la informació, per si ella considera que s'ha de publicar.  
@@ -158,7 +155,7 @@ Exemple de la breu descripció del curs
 
 [:material-link-box: Demanar espai en Aules]( {{enlaces.demanar_espai_AULES}} ){: .md-button target="_blank"}
 
-* Una vegada tinga'm el Aules creat hem de possar *el banner del curs*. Per tal d'assegurar-nos de que apareguen els **logos institucionals** (FSE, SKILLS, GVA, Ministeri, DGFP, CEFIRE FP)
+* Una vegada tinga'm el Aules creat hem de possar *el banner del curs*. Per tal d'assegurar-nos de que apareguen els **logos institucionals** (FSE, GVA, Ministeri, CEFIRE FP)
 
 
 
@@ -175,8 +172,9 @@ Exemple de la breu descripció del curs
 * Realitzar la **baremació** i la **selecció de places**. Vore tutorial de [Gesform](../tutorials/tutorial_gesform.md#passar-a-confirmar-un-curs-i-barem){target="_blank"}.
 * Passar el curs a **estat de confirmació** en [Gesform](../tutorials/tutorial_gesform.md#passar-a-confirmar-un-curs-i-barem){target="_blank"}.
 * Les llistes d’admesos i exclosos es generen automàticament.
-* Enviar un **correu electrònic als inscrits** informant-los (seguint el model establit).
+* Enviar des de Gesform un **correu electrònic als inscrits** informant-los.
 
+<!--
 ```
 Assumpte.- Confirmació 25FP32CF017 - Jornadas del Cloud 2025
 
@@ -218,7 +216,7 @@ Saludos.
 ```
 
 ---
-
+-->
 ### 📰 Publicació del llistat definitiu
 
 * En esta fase haurem **[d'Importar els participants a AULES](../tutorials/tutorial_gesform.md#sincronitza-participants-en-aules){target="_blank"}**.
@@ -268,7 +266,7 @@ Saludos,
 
 En el cas de les formacions **online**, cal comprovar que:
 
-* El ponent haja col·locat correctament els **logos institucionals** (FSE, SKILLS, GVA, Ministeri, DGFP, CEFIRE FP).
+* El ponent haja col·locat correctament els **logos institucionals** (FSE, GVA, Ministeri, DGFP, CEFIRE FP).
 * El **banner del curs** estiga publicat a l’espai d’AULES.
 
 ---

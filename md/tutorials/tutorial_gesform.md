@@ -254,7 +254,7 @@ Treballarem en la pantalla que apareix en la que consten tots els inscrits.
 
 ![](../images/gesform/cfcae6cd16d42aeebe34292ce925d150e4213a7b.png){.center }
 
-   El primer que farem serà mirar si com a participant apareix alguna persona amb el nom del coordinador. Aquests seran participants que no han sigut trobats per Gesform i els inscriu amb el nom del coordinador.
+  <!-- El primer que farem serà mirar si com a participant apareix alguna persona amb el nom del coordinador. Aquests seran participants que no han sigut trobats per Gesform i els inscriu amb el nom del coordinador.
 
 Si fem doble clic al nom del coordinador s'obrirà una finestra amb les dades de la persona que hi ha al darrere d'aquesta inscripció.
 
@@ -298,7 +298,9 @@ Salutacions
 
 ```
 
-Una vegada ja tenim a tots els participants localitzats (els casos que tenim pendents el podem deixar per a un vegada acabe el termini de confirmació afegir-los). Anem a **Extintor -- Definir baremo**
+Una vegada ja tenim a tots els participants localitzats (els casos que tenim pendents el podem deixar per a un vegada acabe el termini de confirmació afegir-los). -->
+
+Anem a **Extintor -- Definir baremo**
 
 ![](../images/gesform/b65c105d5d3d783696dfdf882ea62eb44085de50.png){.center }
 
@@ -377,7 +379,9 @@ Per tal que el curs estiga ja en confirmació pels participants, caldrà passar 
 ![Interfaz de usuario gráfica, Aplicación Descripción generada
 automáticamente](../images/gesform/media/image97.png){.center }
 
-Finalment caldrà enviar un **missatge** a **tots els inscrits** informant que comença el període de confirmació.
+En passar a l'estat de confirmació, preguntarà si volem enviar **el missatge de confirmació** a les persones inscrites. Si indiquem que sí, s'enviarà automàticament un correu electrònic a totes les persones inscrites en el curs per informar-les que este ha passat a **estat de confirmació**.
+
+<!--Finalment caldrà enviar un **missatge** a **tots els inscrits** informant que comença el període de confirmació.
 
 
 **Exemple de correu de confirmació (el dia de llistes provisionals)**
@@ -421,7 +425,7 @@ Nos pondremos en contacto contigo en caso de que alguna persona admitida renunci
 Saludos.
 
 ```
-
+-->
 
 ## Llistes definitives per publicar
 
@@ -451,9 +455,10 @@ En la columna **Descripción Estado** tindrem als participants segons el seu est
  -   Seleccionado -- No han fet res, abans estaven en confirmat
  -   Renuncia
 
-![](../images/gesform/a8bf72077f3907084e271c565afbe3c0a918f3d5.png){.center }
+![](../images/gesform/a8bf72077f3907084e271c565afbe3c0a918f3d5.png){.center } 
 
-Mirem si s'ha passat algun en la creació de les llistes provisionals que com a participant tenia el **nom del coordinador**. Ordenem als participants, si no estem segurs filtrem. Si s'ha fet correctament no hauria d'estar cap participant amb el nom del Coordinador.
+{% if false %}
+<!-- Mirem si s'ha passat algun en la creació de les llistes provisionals que com a participant tenia el **nom del coordinador**. Ordenem als participants, si no estem segurs filtrem. Si s'ha fet correctament no hauria d'estar cap participant amb el nom del Coordinador.
 
 Si queda algú donem doble clic al nom i s'obrirà una finestra amb les dades de la persona que hi ha darrere d'aquesta inscripció.
 
@@ -493,11 +498,11 @@ Però el teu DNI no apareix en la BBDD de gestió de la formació del professora
 
 Salutacions
 
+Una vegada ja tenim tots els participants amb la identitat correcta. -->
 
+{% endif %}
 
-```
-
-Una vegada ja tenim tots els participants amb la identitat correcta. Filtrem per **confirmados** i tindrem els confirmats i confirmats provisionals.
+Filtrem per **confirmados** i tindrem els confirmats i confirmats provisionals.
 
 ![Interfaz de usuario gráfica, Aplicación, Tabla Descripción generada automáticamente](../images/gesform/bf6433860f3dd0cc4bea97148c04e48f931ba32c.png){.center }
 
@@ -608,7 +613,7 @@ I farem clic en Importar i ens demanarà un fitxer en format CSV i extensió .tx
 Un vegada importat l'arxiu li donarem a validar, i ens apareixeran dos possibles estats:
 
 * OK: És correcte i es pot importar.
-* NOOK: Hi ha algun error i no es pot importar.
+* NO OK: Hi ha algun error i no es pot importar.
 
 Cladrà comprovar eixos errors.
 
@@ -628,7 +633,7 @@ L'arxiu que s'ha d'importar ha de tindre el següent format:
 * Els camps han d'estar separats per tabuladors, no per comes.
 * El fitxer ha d'estar en format de text pla (.txt) i no en format Excel (.xlsx o .xls).
 
-Podeu fer ús un document de Full de càlcul per a LibreOffice per a crear el fitxer CSV. Un cop creat, caldrà exportar-lo com a text pla (.txt) i assegurar-se que els camps estan separats per tabuladors. Podeu descarregar un exemple de plantilla [ací](../docs/EXEMPLE.csv) per a utilitzar-lo com a guia. Caldrà que l'importeu al LibreOffice Calc i el modifiqueu.
+Podeu fer ús un document de Full de càlcul per a LibreOffice per a crear el fitxer CSV. Un cop creat, caldrà exportar-lo com a text pla (.txt) i assegurar-se que els camps estan separats per tabuladors. Podeu descarregar un exemple de plantilla [ací](../fitxers/EXEMPLE.csv){: target="_blank"} per a utilitzar-lo com a guia. Caldrà que l'importeu al LibreOffice Calc i el modifiqueu.
 
 Quan tingueu que crear un fitxer CSV, heu de Guardar como i Editar les opcins d'esportació.:
 
@@ -805,7 +810,10 @@ Ara caldrà passar el curs a certificació (anteriorment estaria en avaluació).
 ![](../images/gesform/56927266649f405b010902144b72a54bdcd2eeef.png){.center }
 
 !!!warning "IMPORTANT"
-    Una vegada passat el curs a certificar caldrà canviar l'estat de la APP.
+    Una vegada passat el curs a certificar caldrà canviar l'estat de l'APP.  
+    Ha d'estar tota la documentació pujada a l'APP per tal que es puga certificar un curs **(Documentació tècnica, full d'aptes signat pel ponent, acta final signada per l'assessor/a i qüestionari de valoració del curs).**
+
+![](../images/gesform/certificacion.png){.center } 
 
 ## Traure l'acta final
 
@@ -816,11 +824,11 @@ Per continuar caldrà traure l'ACTA FINAL, que caldrà ser signada pel coordinad
 Configurarem la impressora per tal que tinguem el pdf de l'acta.
 
 !!!warning "IMPORTANT"
-    Recorda que l'acta ha de tenir els logos de FSE, per tant has de marcar la casella de **Imprimir Pack Europeo(Logos FSE)**. Si es tracta d'una formació de Skills cal marcar la mateixa casella.
+    Recorda que l'acta en les formacions finançades pel FSE ha de tindre els logos de FSE, per tant has de marcar la casella de **Imprimir Pack Europeo(Logos FSE)**.
 
-![](../images/gesform/a419203aa13d8fc6f3e57bfa116c2675ab434dba.png){.center }"
+![](../images/gesform/a419203aa13d8fc6f3e57bfa116c2675ab434dba.png){.center }
 
-![](../images/gesform/3f6beab7ac77d88ddeb7ab86f3713f3ad03b6747.png){.center }"
+![](../images/gesform/3f6beab7ac77d88ddeb7ab86f3713f3ad03b6747.png){.center }
 
 També podem previsualitzar i si tot és correcte ja li donem a imprimir per guardar l'acta en pdf.
 
@@ -828,18 +836,18 @@ Signar l'acta i arxivar-la a la carpeta del curs.
 
 
 
-## GENERAR CERTIFICATS
+## GENERAR CERTIFICATS - ROL DIRECTOR
 Una vegada està en certificació caldrà generar els certificats. Anem a eines a **Estados i Cert / Generar certificados.**
 
-![](../images/gesform/03ebb1a27df27bd0d4befa8e5238f6d6fa18dcbf.png){.center }"
+![](../images/gesform/03ebb1a27df27bd0d4befa8e5238f6d6fa18dcbf.png){.center }
 
 Apareixerà una pestanya que cal acceptar.
 
-![](../images/gesform/c5baadf8aad3a5ad8a6f0d8d8697ab872c2db9d3.png){.center }"
+![](../images/gesform/c5baadf8aad3a5ad8a6f0d8d8697ab872c2db9d3.png){.center }
 
 En la següent pantalla revisar que els participants, assistents, ponents o professors i coordinadors tinguin un només, si tenen més d'un cal assegurar-se que no estan marcats en aquests casos **certificado no impreso.**
 
-![](../images/gesform/2ba838be487454335c60ef80988333045c956752.png){.center }"
+![](../images/gesform/2ba838be487454335c60ef80988333045c956752.png){.center }
 
 Si es una formació massiva caldrà seleccionar els que es certificaran. Si no és massiva marquem a Selecciona todos.
 
@@ -849,21 +857,21 @@ Caldrà indicar quants volem com a màxim 1500. Podem continuar fins a finalitza
 
 Una vegada acceptat i generat els certificats, cal enviar-los a signatura. Cal anar a eines a **Lista Certificados Edición**
 
-![](../images/gesform/6aecd4499a76f44f32562181aa796ef683e8ebdd.png){.center }"
+![](../images/gesform/6aecd4499a76f44f32562181aa796ef683e8ebdd.png){.center }
 
 Ens apareixerà una llista amb tots els certificats. Indicacions a tindre en compte:
 
-![](../images/gesform/9dac8b6c091c426c9177042b11e1e12e05699f0f.png){.center }"
+![](../images/gesform/9dac8b6c091c426c9177042b11e1e12e05699f0f.png){.center }
 
-![](../images/gesform/86e8b348015f9d8c9447ffccb461e8e3f152c96d.png){.center }"
+![](../images/gesform/86e8b348015f9d8c9447ffccb461e8e3f152c96d.png){.center }
 
-![](../images/gesform/fb40ec8f492532cb1cc7fba2d5f27281c5422fa7.png){.center }"
+![](../images/gesform/fb40ec8f492532cb1cc7fba2d5f27281c5422fa7.png){.center }
 
 En modelo certificado cal que estigui o certificat amb hores per ponents o certificat general per assistents.
 
 Per tal de generar els certificats filtrem per A (Correcte) per filtrar triem una casella on estigui la A, i anem a la part superior i donem a filtrar.
 
-![](../images/gesform/68bcf084493201706c900e59825525acf2198af0.png){.center }"
+![](../images/gesform/68bcf084493201706c900e59825525acf2198af0.png){.center }
 
 A continuació seleccionem tots (per seleccionar, cal amb la tecla maj polsada clicar al primer i a l'últim registre), si estan seleccionats es posaran en blau.
 
@@ -879,7 +887,7 @@ S'obrirà una finestra on està un exemple del certificat generat. Cal comprovar
 
 Si tot ok li donem a **Validar certificado.**
 
-![](../images/gesform/5fe3d6f365368abbeae3f8059502427b61c74435.png){.center }"
+![](../images/gesform/5fe3d6f365368abbeae3f8059502427b61c74435.png){.center }
 
 Una vegada validats els certificats comprovar que s'han pujat a signatura de manera correcta. Cal actualitzar i comprovar que ha passat de R a B i posteriorment a F.
 
@@ -888,9 +896,9 @@ Una vegada validats els certificats comprovar que s'han pujat a signatura de man
 ## ALTA EN GESFORM PONENT NO DOCENT
 
 !!!warning "IMPORTANT"
-    Des d'inici de 2025 no es permetrà l'alta de ponents no docents en Gesform, per a donar d'alta a un ponent o arreglar el nom d'un docent que no apareix bé, caldrà contactar amb compteformacio@gva.es i seran ells qui donen d'alta al ponent o arreglen el nom del docent.
+    Des d'inici de 2025 no es permetrà l'alta de ponents no docents en Gesform, per a donar d'alta a un ponent o arreglar el nom d'un docent que no apareix bé, caldrà contactar amb **compteformacio@gva.es** i seran ells qui donen d'alta al ponent o arreglen el nom del docent.
 
-A vegades hi ha ponents que no estan en Gesform, si són no docents només caldrà donar-los d'alta en Gesform, si són docents caldrà una vedada donats d'alta caldrà donar d'alta en amb les Dades docents.
+A vegades hi ha ponents que no estan en Gesform, si són no docents només caldrà donar-los d'alta en Gesform, si són docents caldrà una vegada donats d'alta pel departament corresponent, donar d'alta les dades docents.
 
 Entrar a l'edició on volem posar com a ponent al participant. Anar a **Mis Ediciones -- Ver** i entrar a l'edició.
 
@@ -908,7 +916,7 @@ Nota ignorar la finestra que apareix -- donar a **Aceptar**
 
 ![](../images/gesform/media/image145.png){.center }
 
-Posem el DNI de la persona per comprovar si ja apareix al sistema -- Si no ho troba és quan s'ha de donar d'alta.
+Posem el DNI de la persona per comprovar si ja apareix al sistema <!---- Si no ho troba és quan s'ha de donar d'alta.-->
 
 ![](../images/gesform/media/image146.png){.center }
 
@@ -916,7 +924,7 @@ Apareixerà una finestra com aquesta.
 
 ![](../images/gesform/media/image147.png){.center }
 
-Per afegir al nou usuari anem a **Extintor del campo de persona -- Alta**
+<!--Per afegir al nou usuari anem a **Extintor del campo de persona -- Alta** 
 
 ![](../images/gesform/media/image148.png){.center }
 
@@ -924,7 +932,9 @@ Omplir les dades de la persona (la lletra del DNI no cal posar-la, si és correc
 
 ![](../images/gesform/9aa94bcdc05a03467ec82c000034ee1f1a89c592.png){.center }
 
-Una vegada donat d'alta caldrà posar-lo a l'edició, si és ponent, caldrà triar la P de Professor, si és assessor en Derecho a certificación caldrà posar que NO.
+Una vegada donat d'alta -->
+
+ Caldrà posar-lo a l'edició / curs, si és ponent, caldrà triar la P de Professor, si és assessor en derecho a certificado caldrà posar que NO.
 
 ![](../images/gesform/media/image150.png){.center }
 
@@ -960,7 +970,7 @@ Una vegada ja tinguen la dieta creada només queda generar el PDF. Anirem a *Inf
 
 ![Informes de pago](./../images/gesform/min5.png){.center}
 
-I sleccionarem *Minuta: Informe Minuta*:
+I seleccionarem *Minuta: Informe Minuta*:
 
 ![Minuta: Informe Minuta](./../images/gesform/min6.png){.center}
 

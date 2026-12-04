@@ -24,7 +24,7 @@ Una vegada definida la formació, cal crear el curs en Gesform. Accedeix a la pl
     * 📋 **Llistat definitiu i inici del curs** → 1 setmana abans de començar.
 
 
-Una vegada donat d’alta el curs, Gesform generarà un codi semblant a **2XFPxxCF0xx**, que utilitzarem per a identificar-lo en tota la documentació.
+Una vegada donat d’alta el curs, Gesform generarà un codi semblant a **2XFPXXCFXXX**, que utilitzarem per a identificar-lo en tota la documentació.
 
 ---
 
@@ -52,7 +52,7 @@ I després omplir les dades en l'aplicació:
 És important respectar l’ordre de les dates: inscripció, confirmació i llistes definitives.
 
 !!! note "⭐ Tip"
-    Si polses el botó "Importar de Gesform", t'impoorte les dades de Gesfrom i no cal possar res a mà.
+    Si polses el botó "Importar de Gesform", s'importaran les dades de Gesfrom i no caldrà possar res a mà.
 
 🔄 Estats de la formació
 
@@ -105,8 +105,7 @@ El **mapejat de la Competència Digital Docent (CDD)** és un procés obligatori
 El mapejat s'ha de realitzar obligatòriament en:
 
 * Formacions **FSE**
-* Formacions **PAA**
-* Formacions **SKILLS**
+* Formacions **PAA**,**AAPP**
 * Altres accions formatives de la mateixa naturalesa
 
 El mapejat s'ha de realitzar independentment de la modalitat de la formació, tant en formacions **presencials** com **en línia**.
@@ -146,9 +145,9 @@ Per tant, cal tindre en compte que:
 * **El ponent emplena i signa el seu qüestionari CDD.**
 * **L'assessor/a utilitza la informació facilitada pel ponent per a emplenar el formulari CDD en l'aplicació.**
 
-Quan s'hagen pujat tots els qüestionaris dels ponents i l'assessor/a haja emplenat el formulari CDD amb les dades corresponents, **el procediment quedarà completat**.
+Quan s’hagen pujat tots els qüestionaris CDD dels ponents, l’assessor/a haja emplenat el formulari CDD amb les dades corresponents i haja marcat la casella de confirmació de l’assessor/a, **el procediment quedarà completat**.
 
-![CDD](../images/gestioformacions/cdd.png){: .center}
+![CDD](../images/gestioformacions/CDD_imagen.png){: .center}
 
 ---
 
@@ -169,13 +168,13 @@ La **designa** i els **informes de necessitats** es gestionen des del mateix apa
 | Tipus de ponent | Actuació en l’aplicació | Document o resultat | Signatura |
 | --- | --- | --- | --- |
 | **Jo mateix** | Marcar la casella corresponent. | No cal generar designa ni informe. | No correspon. |
-| **Ponent de la GVA** | Generar la designa i enviar-la des de l’aplicació. | **Designa**. | Director/a de la DGFP en formacions FSE o director/a de la SGFP en formacions AAPP i PAA. |
+| **Ponent de la GVA** | Generar la designa i enviar-la des de l’aplicació. | **Designa**. | Director/a de la SGFP en formacions FSE, AAPP i PAA. |
 | **Ponent no GVA (assalariat)** | Descarregar l’informe, emplenar-lo i pujar-lo de nou a l’aplicació. | **Informe de necessitats de contractació de personal no GVA**. | Director del CEFIRE d’FP. |
 | **Ponent no GVA (autònom o empresa)** | Descarregar l’informe, emplenar-lo i pujar-lo de nou a l’aplicació.<br><br>També cal pujar el **pressupost o la factura proforma** amb totes les dades requerides. | **Informe de necessitats de contractació d’empresa**.<br><br>**Pressupost o factura proforma**. | Director del CEFIRE d’FP. |
 
 El document que cal tramitar en aquest apartat depén de la relació del ponent amb l’Administració:
 
-* En el cas d’un **ponent de la GVA**, l’aplicació genera la **designa**, que formalitza la seua participació en la formació. La designa s’envia des de l’aplicació perquè la signe la direcció competent segons la campanya: la DGFP en les formacions FSE, o la SGFP en les formacions AAPP i PAA. La gestió queda completada quan la designa ha estat signada.
+* En el cas d’un **ponent de la GVA**, l’aplicació genera el **designa**, que formalitza la seua participació en la formació. El designa s’envia des de l’aplicació perquè la signe la direcció de la SGFP en les formacions FSE, AAPP i PAA. La gestió queda completada quan la designa ha estat signada.
 * En el cas d’un **ponent no GVA assalariat**, cal elaborar l’**Informe de necessitats de contractació de personal no GVA**. Aquest informe explica i justifica per què és necessari contractar aquesta persona, i l’ha de signar el director del CEFIRE d’FP abans de continuar amb la tramitació del pagament mitjançant minuta.
 * En el cas d’un **ponent no GVA autònom o d’una empresa**, cal elaborar l’**Informe de necessitats de contractació d’empresa** i pujar-lo a l’aplicació. Aquest informe justifica la contractació i és necessari per a tramitar el contracte menor. També cal pujar a l’aplicació, abans de la formació, el **pressupost o la factura proforma** amb totes les dades requerides. L’informe l’ha de signar el director del CEFIRE d’FP abans que l’autònom o l’empresa puga presentar la factura electrònica corresponent.
 
@@ -228,12 +227,19 @@ A continuació podeu vore una taula resum de la documentació que cal preparar s
         <td>✓</td>
       </tr>
       <tr>
+       </tr>
         <td>Dades del ponent</td>
         <td></td>
         <td>✓</td>
         <td>✓</td>
         <td>✓</td>
       </tr>
+      <tr>
+        <td>Guia didàctica de la formació</td>
+        <td>✓</td>
+        <td>✓</td>
+        <td>✓</td>
+        <td>✓</td>
       <tr>
         <td>Autorització d’ús de materials oberts</td>
         <td>✓</td>

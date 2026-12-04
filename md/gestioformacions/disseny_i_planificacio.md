@@ -29,14 +29,18 @@ Cal tindre en compte els criteris següents segons el tipus de formació:
 
 ### 👥 Tipus de ponents
 
+
 En les accions formatives del CEFIRE existeixen quatre tipus de ponents. És important seleccionar correctament el tipus de ponent, ja que d’això dependrà la documentació que caldrà tramitar i la forma en què es realitzarà el pagament.
+
 
 | Tipus de ponent | Quan s’utilitza | Forma de pagament | Documentació necessària* |
 | --- | --- | --- | --- |
-| **Jo mateix (assessor/a del CEFIRE)** | Quan l’assessor/a del CEFIRE imparteix la formació. | No hi ha remuneració econòmica. | <ul><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li><li>Campanya: **PAA CEFIRE**.</li></ul> |
-| **Ponent de la GVA** | Docent o professional que presta serveis per a la Conselleria d’Educació. | Mitjançant minuta. | <ul><li>Fitxa econòmica.</li><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li></ul> |
-| **Ponent no GVA (assalariat)** | Aquesta modalitat està destinada a persones que **no pertanyen a la Conselleria d’Educació** i que imparteixen la formació a títol personal.<br><br>Pot tractar-se de:<ul><li>Un treballador assalariat d’una empresa.</li><li>Un professional autònom que, excepcionalment, **no emet factura** i percep la remuneració mitjançant minuta.</li><li>S’haurà de comprovar si està donat d’alta en Gesform; si no ho està, caldrà donar-lo d’alta.</li></ul> | Mitjançant minuta. | <ul><li>Fitxa econòmica.</li><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li><li>Informe de necessitats.</li></ul> |
-| **Ponent no GVA (autònom o empresa)** | Autònom que factura els seus serveis o empresa que factura la formació. | Mitjançant factura electrònica a través de FACE. | <ul><li>Fitxa econòmica.</li><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li><li>Informe de necessitats.</li><li>Factura proforma.</li><li>Una vegada acabada la formació, pujar la factura a FACE.</li></ul> |
+| **Jo mateix (assessor/a del CEFIRE)** | Quan l’assessor/a del CEFIRE imparteix la formació. | No hi ha remuneració econòmica. | <ul><li>Guia didàctica de la formació.</li><li>Dades del/de la ponent.</li><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li><li>Campanya: **PAA CEFIRE**.</li></ul> |
+| **Ponent de la GVA** | Docent o professional que presta serveis per a la Conselleria d’Educació. | Mitjançant minuta. | <ul><li>Guia didàctica de la formació.</li><li>Dades del/de la ponent.</li><li>Fitxa econòmica.</li><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li></ul> |
+| **Ponent no GVA (assalariat)** | Aquesta modalitat està destinada a persones que **no pertanyen a la Conselleria d’Educació** i que imparteixen la formació a títol personal.<br><br>Pot tractar-se de:<ul><li>Un treballador assalariat d’una empresa.</li><li>Un professional autònom que, excepcionalment, **no emet factura** i percep la remuneració mitjançant minuta.</li><li>S’haurà de comprovar si està donat d’alta en Gesform; si no ho està, caldrà donar-lo d’alta.</li></ul> | Mitjançant minuta. | <ul><li>Guia didàctica de la formació.</li><li>Dades del/de la ponent.</li><li>Fitxa econòmica.</li><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li><li>Informe de necessitats.</li></ul> |
+| **Ponent no GVA (autònom o empresa)** | Autònom que factura els seus serveis o empresa que factura la formació. | Mitjançant factura electrònica a través de FACE. | <ul><li>Guia didàctica de la formació.</li><li>Dades del/de la ponent.</li><li>Fitxa econòmica.</li><li>Autorització d’ús de materials oberts.</li><li>Autorització de gravació i difusió.</li><li>Informe de necessitats.</li><li>Factura proforma.</li><li>Una vegada acabada la formació, pujar la factura a FACE.</li></ul> |
+
+
 
 #### ⚠️ Cas especial: ponent no GVA (autònom o empresa)
 
@@ -86,7 +90,8 @@ En les accions formatives del CEFIRE existeixen quatre tipus de ponents. És imp
 
 !!!warning "Atenció - Alta en FACE"
     Heu de tenir en compte que les factures han d'estar donades d'alta en FACE, per tant, l'empresa suministradora serà l'encarregada de donar d'alta la factura en el sistema. El sistema FACE és un sistema de gestió de factures electròniques que permet a les empreses presentar les seues factures a l'administració pública de manera electrònica. Se li pot facilitar la següent documentació a la empresa:  
-    [:material-microsoft-word: Documentació FACe per a l'empresa per a formacions FSE]( {{enlaces.instruccions_FACE_DGFP}} ){: .md-button target="_blank"} [:material-microsoft-word: Documentació FACe per a l'empresa per a formacions PAA / AAPP]( {{enlaces.instruccions_FACE_SDGFP}} ){: .md-button target="_blank"}
+    <!--[:material-microsoft-word: Documentació FACe per a l'empresa per a formacions FSE]( {{enlaces.instruccions_FACE_DGFP}} ){: .md-button #target="_blank"} -->
+    [:material-microsoft-word: Documentació FACe per a l'empresa per a formacions FSE / PAA / AAPP]( {{enlaces.instruccions_FACE_SDGFP}} ){: .md-button target="_blank"}
 
 
 !!!note "Video explicatiu de com fer una factura electrònica en Facturae i pujar-la a FACE"
@@ -108,13 +113,27 @@ A continuació podeu vore una taula resumde la documentació que generará l'apl
     </thead>
     <tbody>
       <tr>
+        <td>Guia didàctica de la formació</td>
+        <td>✓</td>
+        <td>✓</td>
+        <td>✓</td>
+        <td>✓</td>
+      </tr>
+      <tr>
+        <td>Dades del/de la ponent</td>
+        <td>✓</td>
+        <td>✓</td>
+        <td>✓</td>
+        <td>✓</td>
+      </tr>
+      <tr>
         <td>Fitxa Económica</td>
         <td></td>
         <td>✓</td>
         <td>✓</td>
         <td>✓</td>
       </tr>
-            <tr>
+      <tr>
         <td>Autorització d'ús de materials oberts</td>
         <td>✓</td>
         <td>✓</td>
@@ -149,7 +168,6 @@ A continuació podeu vore una taula resumde la documentació que generará l'apl
         <td></td>
         <td>✓</td>
       </tr>
-
     </tbody>
   </table>
 </div>
@@ -168,7 +186,7 @@ A continuació podeu vore una taula resumde la documentació que generará l'apl
 
 ### 🗂️ **Alta en PROPER**
 ⚠️ **"IMPORTANT - PONENTS ALTA EN PROPER PER A PODER COBRAR"**  
-Els ponents han de donar-se d’alta al procediment **PROPER** i enviar-nos el corresponent justificant. Els comptes que els comptes siguin **personals i nominals**.  
+Els ponents han de donar-se d’alta al procediment **PROPER** i enviar-nos el corresponent justificant. Cal assegurar-se que els comptes siguin **personals i nominals**.  
 [Enllaç a PROPER]( {{enlaces.proper}} ){target="_blank"}
 
 El **PROPER caduca als 3 mesos**, per tant, han de donar-se d'alta quan acaben la formació (si ja estan deurien de tornar-se a donar d'alta).
@@ -187,7 +205,7 @@ El **PROPER caduca als 3 mesos**, per tant, han de donar-se d'alta quan acaben l
 ---  
 
 ### 📄 **Planificació de la formació - Sol·licitud de formació**
-Una vegada definida la formació, cal introduir en l’aplicació del CEFIRE d’FP tota la informació bàsica: títol del curs, durada, horaris previstos, ponents, nombre estimat de participants i necessitats logístiques. També cal indicar la **campanya a la qual pertany el curs**: **AAPP, PAA, FSE o Skills**.
+Una vegada definida la formació, cal introduir en l’aplicació del CEFIRE d’FP tota la informació bàsica: títol del curs, durada, horaris previstos, ponents, nombre estimat de participants i necessitats logístiques. També cal indicar la **campanya a la qual pertany el curs**: **AAPP, PAA o FSE**.
 
 Tota la informació de la formació s’introdueix directament en l’aplicació del CEFIRE d’FP. 
 

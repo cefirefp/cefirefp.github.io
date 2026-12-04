@@ -1,15 +1,15 @@
 
-Una vegada finalitzada l’acció formativa i recollides totes les dades de seguiment, cal dur a terme el **procés de tancament i certificació**. Aquest pas és imprescindible per deixar la formació completament justificada davant del CEFIRE, la DGFP i els organismes finançadors (FSE / SKILLS).
+Una vegada finalitzada l’acció formativa i recollides totes les dades de seguiment, cal dur a terme el **procés de tancament i certificació**. Aquest pas és imprescindible per deixar la formació completament justificada davant del CEFIRE, la DGFP, SGFP i els organismes finançadors (FSE).
 
 ---
 
 ## 🗂️ 1. Reunir i arxivar totes les evidències 📸
 
-S’han de recopilar les **evidències** de la formació (obligatori en FSE i SKILLS).
+S’han de recopilar les **evidències** de la formació.
 
 #### 🔹 Què inclou?
 
-* Fotos del curs (presencials o captures online).
+* Fotos del curs (presencials o captures online) amb metadades de data, hora i ubicació. Les fotografies s'han de realitzar amb una aplicació que registre les metadades, com ara Timestamp Camera.
 * Captures de pantalla de sessions en línia.
 * Fulles de signatures.
 * Publicacions en fòrums d’AULES.
@@ -17,18 +17,39 @@ S’han de recopilar les **evidències** de la formació (obligatori en FSE i SK
 
 #### 📁 On guardar-les?
 
-1. A la subcarpeta del curs: **25FPXXCF0XX_tec**
-2. I en el document: **25FPXXCF0XX_Evidencias.docx**
+1. Tot a la aplicació: 
+![Evidencias](../images/Tec.png){.center}
+
 
 ---
 ## 📄 2. Recollida d’APTES i NO APTES
 
-El primer pas és obtindre la documentació que acredita el resultat de cada participant. Per tant ens fa falta un document per part del ponent amb els APTES i NO APTES.
+El primer pas és recopilar tota la documentació que acredita el desenvolupament de la formació i els resultats obtinguts pels participants.
 
-- Si és **formació online**, normalment, les qualificacions es poden extraure d’**AULES**.
-- Si és **jornada presencial**, cal recollir la **fulla de signatures**.
+La documentació que cal aportar depén de la modalitat de la formació:
 
-Tot aquest material s’ha de guardar dins de la carpeta: **25FPXXCF0XX_tec**
+- **Formació en línia:**
+    - Qualificacions obtingudes a **AULES**.
+    - Fulls de signatures o controls d’assistència de les sessions síncrones, si n’hi ha.
+    - **Document d’APTES i NO APTES**, signat digitalment pel ponent.
+
+- **Formació presencial:**
+    - Fulls de signatures o controls d’assistència de les sessions.
+    - **Document d’APTES i NO APTES**, signat digitalment pel ponent.
+
+A més, en tots els casos, cal aportar l’**acta final de la formació**, signada digitalment per l’assessor o assessora responsable.
+
+Tota la documentació justificativa s’ha de pujar a l’aplicació en els apartats corresponents:  
+
+  - **Document d’APTES:** un únic PDF amb la relació de participants aptes i no aptes, signat digitalment pel ponent.
+  - **Justificació dels aptes:** els justificants d’assistència o les qualificacions d’AULES, segons corresponga. Cal pujar cada document per separat, sense agrupar diversos justificants en un únic PDF.
+  - **Acta de la formació:** acta final signada digitalment per l’assessor o assessora.
+
+![Documento de aptos](../images/Aptos.png){: .center}
+
+![Acta de la formación](../images/acta.png){: .center}
+
+
 
 #### ⚠️ Requisits per a l’emissió d’APTE
 
@@ -61,20 +82,24 @@ Des de Gesform:
 
 1. Genera **l’ACTA FINAL oficial** des de GESFORM.
 2. Signa-la digitalment.
-3. Guarda-la en la carpeta del curs amb el nom: **25FPXXCF0XX_ACTA FINAL.pdf**
+3. Guarda-la en l'APP apartat certificació:
+![Acta de la formación](../images/acta2.png){: .center}
+
 
 En el següent enllaç pots core com es fa en el tutorial de gesform --> [Traure l'acta final]( ../tutorials/tutorial_gesform.md/#traure-lacta-final ){:target="_blank"}. 
 
 ---
 
-## 📚 5. Omplir documents administratius finals
+## 📚 5. Omplir documents administratius finals - Documentació Tècnica
 
 Els següents documents són obligatoris en el tancament de qualsevol formació:
 
 * **[codi_curs]_CuadroTexto.docx**
-* **[codi_curs]_FSE_Ficha_seguimiento.docx** (en cursos FSE o SKILLS)
+* **[codi_curs]_Evidencias.docx**
+* **[codi_curs]_FSE_Ficha_seguimiento.docx** (en cursos FSE)
 
-Una vegada omplits, s’han de guardar en la carpeta del curs.
+Una vegada omplits, s’han de guardar en l'APP:
+![Acta de la formación](../images/Tec.png){: .center}
 
 ---
 
@@ -126,10 +151,10 @@ Segons el tipus de ponent, cal preparar la documentació corresponent a la justi
 
 ### 📝 6.1. Obtindre el CERTIFICA
 
-Una vegada tancada tota la documentació administrativa prèvia, cal generar el document **CERTIFICA** utilitzant l’aplicació **crea_designa** quan la formació es impartida per un **ponent GVA o ponent no GVA que cobra per minuta**.
+Una vegada tancada tota la documentació administrativa prèvia, cal generar el document **CERTIFICA** utilitzant l’aplicació, quan la formació es impartida per un **ponent GVA o ponent no GVA que cobra per minuta**. Aquesta opció s’activarà en l’aplicació **una vegada haja finalitzat el curs**.
 
 
-[Aplicació Ferramentes de gestió CEFIRE FP]( {{enlaces.ferramentes_cefire_fp}}){: .md-button target="_blank"}  
+<!-- [Aplicació Ferramentes de gestió CEFIRE FP]( {{enlaces.ferramentes_cefire_fp}}){: .md-button target="_blank"}  
 
 En l'aplicació premem el botó "crea designa FSE" o "crea designa AAPP/PAA" segons el fons que paga el curs.
 
@@ -148,12 +173,33 @@ Els certifica signats els podrem trobar en la carpeta.
 [:material-folder: Carpeta certifica signats]( {{enlaces.certifica_signats}} ){: .md-button target="_blank"}
 
 ---
+-->
+![Certificado](../images/Certyminuta.png){: .center}
 
 ### 📝 6.2. Crear la MINUTA
 
 La **Minuta** s'ha de realitzar quan el **Certifica estiga signat** i quan la formació es impartida per un **ponent GVA o ponent no GVA que cobra per minuta**.
+La minuta s’ha de generar també mitjançant l’aplicació.
+
+A més, cal introduir les dades bancàries i la **direcció postal del ponent**:
+
+- Número de compte bancari on es farà l’ingrés.
+- Adreça postal completa del ponent.
+
+**IMPORTANT:**  
+
+- El compte bancari indicat ha d’estar donat d’alta en **PROPER** i el ponent n’ha de constar com a titular.  
+
+- L’alta en PROPER té una vigència de uns **3 mesos**. Per tant, cal comprovar que estiga vigent en el moment de tramitar la minuta. Si ha caducat, el ponent haurà de tornar a donar-se d’alta.
+- També s’ha de pujar a l’aplicació el **justificant d’alta o d’actualització de PROPER**.
 
 La minuta s’ha de generar també mitjançant l’aplicació.  
+![Certificado](../images/Certyminuta.png){: .center}
+![Certificado](../images/minuta.png){: .center}
+![Certificado](../images/minuta2.png){: .center}
+![Certificado](../images/PROPER.png){: .center}
+
+{% if false %}
 
 [Aplicació Ferramentes de gestió CEFIRE FP]( {{enlaces.ferramentes_cefire_fp}}){: .md-button target="_blank"}  
 
@@ -179,7 +225,7 @@ Alcaració d'alguns dels camps:
     * Professor --> Posar A24
     * Catedràtic --> Posar A26
     * Si no es docent --> Posar No aplica
-* **Relació Jurídica**: Indicar el tipus de funcionari que és el ponent:
+  * **Relació Jurídica**: Indicar el tipus de funcionari que és el ponent:
     * Funcionari de carrera  --> Posar FC
     * Funcionari interí --> FI
     * No es funcionari --> Posar no aplica 
@@ -192,6 +238,8 @@ Alcaració d'alguns dels camps:
 La minuta li la enviarem al **ponent** per a que ens la **signe digitalment** i després haurem de posar-la en la carpeta "minutes signades".  
 [:material-folder: Carpeta minutes signades]( {{enlaces.minutes_signades}} ){: .md-button target="_blank"}
 
+
+{% endif %}
 ---
 
 ### 📄 6.3. Generar el RESOLC { #resolc }

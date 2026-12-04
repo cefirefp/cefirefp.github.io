@@ -79,7 +79,8 @@ Les evidències són elements que permeten documentar que la formació s’ha re
 
 **Formacions Presencials:**
 
-  * Fotos del **roll-up**, aula, professor i alumnes 🏫👩‍🏫👨‍🎓.
+  * Fotos del **roll-up**, aula, professor i alumnes 🏫👩‍🏫👨‍🎓. Les fotografies han de contindre **metadades de data, hora i ubicació**, per la qual cosa s'han de realitzar amb una aplicació que les registre automàticament. Es recomana utilitzar l'aplicació **Timestamp Camera**, que incorpora esta informació directament en les imatges i facilita la seua verificació posterior.
+  Podeu enviar aquest vídeo als ponents perquè coneguen el procediment. Per a veure'l, feu clic [ací](../images/video.mp4){: target="_blank"}.
 
     * **Per què:** Serveix com a prova que la formació s’ha dut a terme al centre i que els participants han assistit.
     * **Detalls a recollir:** Asegura’t que la foto incloga l’aula completa, el professor impartint la classe i els alumnes participants.
@@ -95,7 +96,7 @@ Les evidències són elements que permeten documentar que la formació s’ha re
 
 **Formacions Online:**
 
-  * **Captures de pantalla** de sessions síncrones 💻📷.
+  * **Captures de pantalla** de sessions síncrones 💻📷. Per cada sessió síncrona, cal registrar un **full de control d'assistència** de les persones participants. El full d'assistència s'obté des de Gesform, s'ha de conservar com a evidència de la realització de la sessió i, posteriorment, s'ha de pujar a l'APP juntament amb la resta de la documentació justificativa.
 
     * **Per què:** Demostren la participació dels alumnes en les videoconferències o classes en línia.
     * **Detalls a recollir:** Nom de la sessió, data, hora, alumnes assistents i professor que imparteix la classe.
@@ -125,13 +126,13 @@ L’objectiu d’aquest apartat és **fer un seguiment de l’assistència i par
 
 * **Presencial:**
 
-  * Comprovar l’assistència de cada alumne a cada sessió mitjançant les **fulles de signatura** 📝.
-  * Si un alumne **no assisteix a la primera o segona sessió**, enviar un **avís de recordatori** ⚠️.
+    * Comprovar l’assistència de cada alumne a cada sessió mitjançant les **fulles de signatura** 📝.
+    * Si un alumne **no assisteix a la primera o segona sessió**, enviar un **avís de recordatori** ⚠️.
 
 * **Online:**
 
-  * Comprovar que els alumnes accedeixen a la plataforma almenys una vegada per setmana 💻.
-  * Si després d’una setmana un alumne **no entra a la plataforma ni participa**, enviar un **avís** ⚠️.
+    *  Comprovar que els alumnes accedeixen a la plataforma almenys una vegada per setmana 💻.
+    * Si després d’una setmana un alumne **no entra a la plataforma ni participa**, enviar un **avís** ⚠️.
 
 ---
 
@@ -164,12 +165,12 @@ Els fòrums són un **element clau per al seguiment i la interacció dels alumne
 
 ### 📋 **Justificants d'assistència dels participants**
 
-Els justificants d’assistència serveixen per **acreditar oficialment la participació dels alumnes** en les formacions. Com a assessors, com a assessors, podem **signar i emetre justificants d'assistència** per als participants que ens ho soliciten.
+Els justificants d’assistència serveixen per **acreditar oficialment la participació dels alumnes** en les formacions. Com a assessors, podem **signar i emetre justificants d'assistència** per als participants que ens ho soliciten.
 
 **Tipus de documents:**
 
- [:material-microsoft-word: Formacions FSE i Skills]( {{enlaces.justificant_assitencia_FSE_SKILLS}} ){: .md-button target="_blank"}
- [:material-microsoft-word: Formacions PAA]( {{enlaces.justificant_assitencia_PAA}} ){: .md-button target="_blank"}
+ [:material-microsoft-word: Formacions FSE]( {{enlaces.justificant_assitencia_FSE_SKILLS}} ){: .md-button target="_blank"}
+ [:material-microsoft-word: Formacions PAA i AAPP]( {{enlaces.justificant_assitencia_PAA}} ){: .md-button target="_blank"}
 
 
 ### 📝 Formularis de la formació
@@ -177,7 +178,7 @@ Els justificants d’assistència serveixen per **acreditar oficialment la parti
 En finalitzar cada acció formativa és **obligatori** incloure i gestionar **dos tipus de formularis**.
 
 1. 🟢 **Formulari de satisfacció** (obligatori per a tot tipus de formacions)
-2. 🟣 **Formulari d’efectes estadístics**, que varia segons si la formació és **FSE** o **SKILLS**
+2. 🟣 **Formulari d’efectes estadístics**, si la formació és **FSE** 
 
 Una bona pràctica és avisar als participants per el foro quan estiguen disponibles els qüestionaris.  
 Exemple de missatge.-
@@ -207,18 +208,19 @@ A més del formulari de satisfacció, s’ha d’incloure el formulari estadíst
 
 ##### 🔹 Formacions FSE
 
-Per a les formacions **FSE**, s’ha d’utilitzar un dels següents formularis (segons la llengua):  
+ Per a les formacions **FSE**, s’ha d’utilitzar un dels següents formularis (segons la llengua):  
 [:material-link: Formulari FSE (Castellà)]({{enlaces.formulari_FSE_cas}}){: .md-button target="_blank"} [:material-link: Formulari FSE (Valencià)]({{enlaces.formulari_FSE_val}}){: .md-button target="_blank"}
 
-##### 🔹 Formacions Skills
+<!--##### 🔹 Formacions Skills
 
 Per a les formacions **Skills**, cal utilitzar el següent formulari estadístic.
 Recorda **duplicar-lo** i adaptar el **nom i codi de la formació** abans de publicar-lo:  
-[:material-link: Formulari Skills]({{enlaces.formulari_SKILLS}}){: .md-button target="_blank"}
+[:material-link: Formulari Skills]({{enlaces.formulari_SKILLS}}){: .md-button target="_blank"}-->
 
 #### 🎥 Ajuda per inserir els formularis
 Podeu vore com afegir correctament els formularis a la web o a l’espai d’AULES amb aquest videotutorial:  
 [:material-video: Videotutorial]( {{enlaces.videotutorial_xarxes_socials_formularis}} ){: .md-button target="_blank"}
+[:material-video: Ver videotutorial](../images/cuestionario.mp4){: .md-button target="_blank"}
 
 
 #### 🟢 Formulari de satisfacció
@@ -231,6 +233,6 @@ Aquest formulari ha d’estar disponible **a l’espai d’AULES del curs**, pre
 
 !!!warning "**NOTA IMPORTANT:**"
     Els dos formularis (satisfacció + estadístic) són **obligatoris** per a totes les accions formatives.
-    Servixen per garantir la **valoració de la qualitat de la formació** i la **validació estadística** davant la DGFP i els organismes finançadors (FSE o SKILLS).
+    Servixen per garantir la **valoració de la qualitat de la formació** i la **validació estadística** davant la DGFP, SGFP i els organismes finançadors (FSE).
 
 
