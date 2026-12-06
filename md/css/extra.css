@@ -231,11 +231,11 @@ table td:contains("✓") {
     color: #B9DDE0;
 }
 .cefire-logo {
-    display: block;
-    width: 300px !important;
-    max-width: 300px !important;
-    height: auto !important;
-    margin: 0 auto;
+    display: block !important;
+    width: 650px !important;
+    max-width: 90%;
+    height: auto;
+    margin: 35px auto 50px !important;
 }
 
 /* CABECERA PRINCIPAL */
@@ -450,4 +450,48 @@ table td:contains("✓") {
     transition: background-color 0.25s ease,
                 color 0.25s ease,
                 transform 0.25s ease;
+}
+.cefire-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    width: 100%;
+    margin: 30px auto 50px;
+    gap: 25px;
+}
+
+.cefire-header .cefire-logo {
+    grid-column: 1;
+    justify-self: end;
+    width: 750px !important;
+    max-width: none !important;
+    height: auto;
+    margin: 0 !important;
+}
+.cefire-header h1 {
+    grid-column: 2;
+    color: #315C68 !important;
+    font-size: 1.7rem !important;
+    font-weight: 400;
+    border: none;
+    margin: 0;
+    text-align: center;
+    white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+    .cefire-header {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cefire-header .cefire-logo {
+        width: 180px !important;
+    }
+
+    .cefire-header h1 {
+        white-space: normal;
+        font-size: 1.4rem !important;
+    }
 }

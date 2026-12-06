@@ -2,12 +2,14 @@
 
 <p class="cefire-eyebrow">FORMACIÓ PROFESSIONAL · CEFIRE</p>
 
-# Espai de treball del CEFIRE FP
-
-<img src="images/cefire-fp.svg" alt="Logotip CEFIRE FP" class="cefire-logo">
-
+<div class="cefire-header">
+    <img src="images/cefire-fp2.svg"
+         alt="Logotip CEFIRE FP"
+         class="cefire-logo">
+    <h1>Espai de treball del CEFIRE FP</h1>
 </div>
 
+</div>
 ### 👋 Benvinguda
 
 Benvinguts i benvingudes a l'espai digital del **CEFIRE de Formació Professional**.

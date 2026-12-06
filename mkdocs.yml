@@ -76,7 +76,7 @@ theme:
     - navigation.top          # boto flotant de tornar a dalt 
     - content.footnote.tooltips
     - mermaid
-  logo: images/icono.jpg
+  logo: images/icono.png
   icon:
     admonition:
       note: octicons/alert-24
