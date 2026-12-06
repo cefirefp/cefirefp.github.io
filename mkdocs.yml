@@ -3,9 +3,10 @@ site_author: Cefire FP
 site_url: https://cefirefp.github.io/docs/
 docs_dir: 'md'
 site_dir: 'docs'
+exclude_docs: |
+  perfil/skills.md
 #repo_url: https://github.com/cefirefp/cefirefp.github.io #para mostrar un link al repositorio
 #repo_name: cefirefp.github.io
-
 edit_uri: '' #Suprimir el icono de edición (https://www.mkdocs.org/user-guide/configuration/#edit_uri)
 
 nav:
@@ -24,7 +25,7 @@ nav:
       - 💶 Gestió dietes ponents: tutorials/dietes_ponents.md
   - Perfils:
       - FSE: perfil/fse.md
-      - Skills: perfil/skills.md
+      #- Skills: perfil/skills.md
       - PAA: perfil/paa.md
 
   - PAF: paf.md

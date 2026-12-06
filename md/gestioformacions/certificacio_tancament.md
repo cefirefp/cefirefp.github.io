@@ -239,7 +239,7 @@ La minuta li la enviarem al **ponent** per a que ens la **signe digitalment** i 
 [:material-folder: Carpeta minutes signades]( {{enlaces.minutes_signades}} ){: .md-button target="_blank"}
 
 
-{% endif %}
+
 ---
 
 ### 📄 6.3. Generar el RESOLC { #resolc }
@@ -247,7 +247,7 @@ La minuta li la enviarem al **ponent** per a que ens la **signe digitalment** i 
 
 🔹 Si el ponent és **ponent GVA** o **ponent no GVA que cobra amb minuta** haurem de fer el RESOLC.
 
-El document **RESOLC** s'ha de realitzar quan el **Certifica estiga signat**, i es genera utilitzant l’aplicació i posar-lo en la carpeta "Resolc per a signar".
+El document **RESOLC** s'ha de realitzar quan el **Certifica estiga signat**, i es genera utilitzant l’aplicació.
 
 [Aplicació Ferramentes de gestió CEFIRE FP]( {{enlaces.ferramentes_cefire_fp}}){: .md-button target="_blank"}  
 
@@ -271,16 +271,31 @@ Podem comprovar els RESOLC signat en la següent carpeta:
 
 [:material-folder: Carpeta resolc signats]( {{enlaces.resolc_signats}} ){: .md-button target="_blank"}
 
+{% endif %}
+
 ### 📄 6.4. Generar INFORME DE CONFORMITAT { #conformitat }
 
 🔹 Si el ponent és **empresa** es fa un **Informe de Conformitat**.  
 
 El **Informe de Conformitat** s'ha de realitzar quan el **Certifica estiga signat**.
 
-Per a realitzar el informe de conformitat haurem d'omplir el següent document segons si la formació es FSE o PAA/AAPP:
+Per a realitzar el informe de conformitat haurem d'omplir la següent documentació en la APP:   
 
-[:material-microsoft-word: Informe de Conformitat  - Formació FSE]( {{enlaces.informe_conformitat_empresa_fse}} ){: .md-button target="_blank"} 
-[:material-microsoft-word: Informe de Conformitat  - Formació PAA / AAPP]( {{enlaces.informe_conformitat_empresa_paa}} ){: .md-button target="_blank"}
+* L'empresa haurà d'haver presentat la factura a través de **FACe** i haver enviat el corresponent justificant de registre. La persona assessora el pujarà a l'apartat de **Certificacions > Conformitat**, juntament amb la factura en format PDF, i emplenarà els camps requerits per l'aplicació.
+
+* Així mateix, haurà de pujar el justificant d'alta en **PROPER** del compte bancari en què s'haurà d'efectuar el pagament. Cal recordar que aquest tràmit té una validesa de **tres mesos** i que la titularitat del compte ha de correspondre a l'empresa beneficiària del pagament.
+
+* Una vegada s'haja pujat tota la documentació, es generarà la conformitat, que serà signada per la direcció del CEFIRE.
+
+| | |
+|---|---|
+| ![](../images/Conformidad1.png) | ![](../images/Conformidad2.png) |
+
+| | | |
+|---|---|---|
+| ![](../images/Conformidad.png) | ![](../images/PROPER_Anonim.png) | ![](../images/Conformidad_Anonim.png) |
+ <!-- [:material-microsoft-word: Informe de Conformitat  - Formació FSE]( {{enlaces.informe_conformitat_empresa_fse}} ){: .md-button target="_blank"} 
+[:material-microsoft-word: Informe de Conformitat  - Formació PAA / AAPP]( {{enlaces.informe_conformitat_empresa_paa}} ){: .md-button target="_blank"} 
 
 
 Una vegada estiga fet, segons si la formació es FSE o PAA o AAPP, el posarem en la seua carpeta corresponent.  
@@ -288,7 +303,7 @@ Una vegada estiga fet, segons si la formació es FSE o PAA o AAPP, el posarem en
 [:material-folder: Carpeta conformitat empresa - Formació FSE]( {{enlaces.conformitat_empresa_fse}} ){: .md-button target="_blank"}
 [:material-folder: Carpeta conformitat empresa - Formació PAA / AAPP]( {{enlaces.conformitat_empresa_paa}} ){: .md-button target="_blank"}
 
-
+--> 
 
 ---
 
@@ -306,10 +321,18 @@ Quan tot estiga complet:
 ✔ Certifica creat  
 ✔ Resol o Informe de conformitat d'empresa creat  
 
-➡ Passa la formació a l’estat **CERTIFICACIÓ** dins de **Gesform**.
+![certifiacio](../images/Certificacio.png){: .center }
+
+
+➡ Passa la formació a l’estat **CERTIFICACIÓ** dins de **Gesform** i sol·licitar la certificació dins de l'APP.  
 
 En el següent enllaç pots core com es fa en el tutorial de gesform --> [Passar a certificar una formació]( ../tutorials/tutorial_gesform.md/#passar-a-certificar-el-curs ){:target="_blank"}. 
 
+![certifiacio](../images/CertificacioSol.png){: .center }
+
+
+
+<!--
 ---
 
 ## 🧩 8. Actualitzar el Kanban: Validació final
@@ -325,3 +348,4 @@ Perquè Gloria i Alfredo validen el tancament:
 Quan ells validen, la formació queda **certificada i tancada oficialment**. ✔️
 
 ---
+-->
