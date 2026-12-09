@@ -1,3 +1,5 @@
+# Fase 01 - 🔍 Detecció de necessitats
+
 El primer que has de tenir clar és que el curs responga a unes necessitats formatives reals i que estiga ben dissenyat. Per a això, és important que es realitze un estudi de necessitats formatives i que es tinga en compte la normativa vigent. Per este motiu, a principi de curs es fa arribar un formulari de necessitats formatives a tots els centres.
 
 La detecció de necessitats permet conéixer les dificultats, els interessos i les demandes del professorat de Formació Professional, així com les novetats relacionades amb les diferents famílies professionals. La informació recollida servirà per a planificar una oferta formativa útil, actualitzada i ajustada a la realitat dels centres.

@@ -1,4 +1,6 @@
 
+# Fase 06 - 🎓 Certificació i tancament de la formació
+
 Una vegada finalitzada l’acció formativa i recollides totes les dades de seguiment, cal dur a terme el **procés de tancament i certificació**. Aquest pas és imprescindible per deixar la formació completament justificada davant del CEFIRE, la DGFP, SGFP i els organismes finançadors (FSE).
 
 ---

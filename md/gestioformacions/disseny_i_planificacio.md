@@ -1,3 +1,5 @@
+# Fase 02 - 📝 Disseny i planificació de la formació
+
 Una formació té diversos passos a seguir; en aquesta part abordarem el disseny de la mateixa, però cal tindre en compte que si aquesta fase no es realitza correctament, pot afectar la gestió posterior de la formació i la correcta justificació de les despeses. Per tant, podria donar-se el cas que la formació no es puga pagar.
 
 El disseny de la formació és fonamental, ja que defineix l’abast del curs, els recursos necessaris i els objectius que es volen assolir. En aquest pas, l’assessor/a inicia la comunicació amb els centres i amb els ponents, i recopila tota la informació necessària per a elaborar una proposta sòlida i coherent amb les necessitats dels participants.
@@ -219,7 +221,7 @@ En l’aplicació, cal accedir a la pestanya **Planificación Formaciones**. Des
 
 L’aplicació mostra un assistent (*wizard*) que guia l’usuari pas a pas. Cal emplenar totes les dades de la formació i revisar-les abans de polsar el botó **Solicitar**.
 
-Una vegada enviada, la formació passarà pels estats següents:
+Durant el procés de preparació i validació, la formació pot trobar-se en els estats següents:
 
 | Estat | Descripció |
 | --- | --- |
@@ -228,6 +230,7 @@ Una vegada enviada, la formació passarà pels estats següents:
 | **Per corregir** | La revisió ha detectat canvis necessaris. Cal revisar el motiu, corregir les dades i tornar a enviar-la. |
 | **No aprovada** | La formació no ha estat aprovada i no pot continuar com a formació vàlida. |
 | **Aprovada** | La formació ha estat validada i passa a **Gestió de Formacions** per a completar-ne la gestió. |
+| **Cancel·lada** | La formació s’ha cancel·lat. Consulta el motiu per a conéixer la causa de la cancel·lació. |
 
 
 ---

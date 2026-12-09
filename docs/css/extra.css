@@ -320,6 +320,102 @@ table td:contains("✓") {
     font-weight: 700;
 }
 
+/* Circuit de gestió de les formacions */
+.formacions {
+    --formacions-accent: #4052b5;
+}
+
+[data-md-color-scheme="slate"] .formacions {
+    --formacions-accent: #b6c4ff;
+}
+
+.formacions .formacions-eyebrow {
+    margin: 0 0 0.6rem;
+    color: var(--formacions-accent);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+
+.formacions h1 {
+    margin: 0 0 0.7rem;
+    color: #315C68;
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+
+[data-md-color-scheme="slate"] .formacions h1 {
+    color: #D8EBEE;
+}
+
+.formacions .formacions-group-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.6rem;
+    margin: 1.4rem 0 0.5rem;
+}
+
+.formacions .formacions-group-heading h2 {
+    margin: 0;
+    color: var(--formacions-accent);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.formacions .formacions-group-heading p {
+    margin: 0;
+    font-size: 0.7rem;
+}
+
+.formacions .cefire-grid {
+    margin-top: 0;
+}
+
+.formacions .cefire-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    min-width: 0;
+    padding: 18px;
+}
+
+.formacions .cefire-card h3,
+.formacions .cefire-card p {
+    margin: 0;
+}
+
+.formacions .cefire-card h3 {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.formacions .cefire-card .formacions-phase {
+    color: var(--formacions-accent) !important;
+    font-size: 0.6rem;
+    letter-spacing: 0.06em;
+}
+
+.formacions .cefire-card p:last-child {
+    margin-top: auto;
+    padding-top: 0.2rem;
+}
+
+.formacions .cefire-card a {
+    display: inline-block;
+    padding: 0.3rem 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .formacions .cefire-card {
+        transition: none;
+    }
+
+    .formacions .cefire-card:hover {
+        transform: none;
+    }
+}
+
 /* PIE DE PÁGINA */
 .cefire-footer {
     text-align: center;

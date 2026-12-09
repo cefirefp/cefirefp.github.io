@@ -1,4 +1,6 @@
 
+# Fase 04 - 🛠️ Preparar la formació
+
 Una vegada validada la proposta de la formació, cal dur a terme diverses accions per a garantir-ne la difusió, la gestió correcta de les inscripcions i la informació als participants.
 
 ---

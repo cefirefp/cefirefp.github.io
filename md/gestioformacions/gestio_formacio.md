@@ -1,4 +1,4 @@
-# Gestió de la formació
+# Fase 03 - ⚙️ Gestió de la formació
 
 Una vegada aprovada la formació, aquesta apareixerà en la pestanya **Gestión de la Formación** de l’aplicació. Des d’aquest apartat podrem completar tota la documentació necessària per a iniciar-la.
 
